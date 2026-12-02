@@ -1,6 +1,4 @@
-# Nutri-AI
-
-# Nutri: my personal weekly meal planner
+# Nutri: a personal weekly meal planner
 
 I built Nutri because planning healthy meals every week takes way too long. You take a quick quiz on how you eat (vegan, vegetarian, or meat and fish), your goal (lose, maintain or gain weight), your body stats and how active you are. Nutri turns your answers into daily calorie, protein, carb and fat targets, then builds a full week of meals sized to fit them, with portion suggestions and real recipes from [TheMealDB](https://www.themealdb.com). Don't like a meal? Swap it, reshuffle the whole week, or change your targets anytime.
 
